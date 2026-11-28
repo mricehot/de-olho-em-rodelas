@@ -1,6 +1,6 @@
 {
  "fonte": "Siconfi - Tesouro Nacional",
- "atualizado_em": "2026-11-27T19:09:29+00:00",
+ "atualizado_em": "2026-11-28T17:46:44+00:00",
  "anos": {
   "2023": {
    "rreo_01": {
@@ -21775,7 +21775,7 @@
   },
   "2026": {
    "rreo_01": {
-    "periodo": 4,
+    "periodo": 5,
     "linhas": [
      {
       "conta": "RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
@@ -21796,35 +21796,35 @@
       "cod_conta": "ReceitasExcetoIntraOrcamentarias",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 15633220.03
+      "valor": 10851085.26
      },
      {
       "conta": "RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
       "cod_conta": "ReceitasExcetoIntraOrcamentarias",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 16
+      "valor": 11.11
      },
      {
       "conta": "RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
       "cod_conta": "ReceitasExcetoIntraOrcamentarias",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 51039323.14
+      "valor": 61890408.4
      },
      {
       "conta": "RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
       "cod_conta": "ReceitasExcetoIntraOrcamentarias",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 52.24
+      "valor": 63.35
      },
      {
       "conta": "RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
       "cod_conta": "ReceitasExcetoIntraOrcamentarias",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 46660676.86
+      "valor": 35809591.6
      },
      {
       "conta": "RECEITAS CORRENTES",
@@ -21845,35 +21845,35 @@
       "cod_conta": "ReceitasCorrentes",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 12837539.43
+      "valor": 10851085.26
      },
      {
       "conta": "RECEITAS CORRENTES",
       "cod_conta": "ReceitasCorrentes",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 13.85
+      "valor": 11.71
      },
      {
       "conta": "RECEITAS CORRENTES",
       "cod_conta": "ReceitasCorrentes",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 47387480.19
+      "valor": 58238565.45
      },
      {
       "conta": "RECEITAS CORRENTES",
       "cod_conta": "ReceitasCorrentes",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 51.12
+      "valor": 62.82
      },
      {
       "conta": "RECEITAS CORRENTES",
       "cod_conta": "ReceitasCorrentes",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 45312519.81
+      "valor": 34461434.55
      },
      {
       "conta": "IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",
@@ -21894,35 +21894,35 @@
       "cod_conta": "ReceitaTributaria",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 103383.34
+      "valor": 118462.05
      },
      {
       "conta": "IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",
       "cod_conta": "ReceitaTributaria",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 1.1
+      "valor": 1.26
      },
      {
       "conta": "IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",
       "cod_conta": "ReceitaTributaria",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 670399.9
+      "valor": 788861.95
      },
      {
       "conta": "IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",
       "cod_conta": "ReceitaTributaria",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 7.1
+      "valor": 8.36
      },
      {
       "conta": "IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",
       "cod_conta": "ReceitaTributaria",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 8767600.1
+      "valor": 8649138.05
      },
      {
       "conta": "Impostos",
@@ -21943,35 +21943,35 @@
       "cod_conta": "Impostos",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 100024.06
+      "valor": 108052.05
      },
      {
       "conta": "Impostos",
       "cod_conta": "Impostos",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 1.08
+      "valor": 1.16
      },
      {
       "conta": "Impostos",
       "cod_conta": "Impostos",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 646851.24
+      "valor": 754903.29
      },
      {
       "conta": "Impostos",
       "cod_conta": "Impostos",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 6.95
+      "valor": 8.11
      },
      {
       "conta": "Impostos",
       "cod_conta": "Impostos",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 8657148.76
+      "valor": 8549096.71
      },
      {
       "conta": "Taxas",
@@ -21992,35 +21992,35 @@
       "cod_conta": "Taxas",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 3359.28
+      "valor": 10410
      },
      {
       "conta": "Taxas",
       "cod_conta": "Taxas",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 2.51
+      "valor": 7.77
      },
      {
       "conta": "Taxas",
       "cod_conta": "Taxas",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 23548.66
+      "valor": 33958.66
      },
      {
       "conta": "Taxas",
       "cod_conta": "Taxas",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 17.57
+      "valor": 25.34
      },
      {
       "conta": "Taxas",
       "cod_conta": "Taxas",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 110451.34
+      "valor": 100041.34
      },
      {
       "conta": "RECEITA PATRIMONIAL",
@@ -22041,35 +22041,35 @@
       "cod_conta": "ReceitaPatrimonial",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 136296.34
+      "valor": 136500.14
      },
      {
       "conta": "RECEITA PATRIMONIAL",
       "cod_conta": "ReceitaPatrimonial",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 16.5
+      "valor": 16.53
      },
      {
       "conta": "RECEITA PATRIMONIAL",
       "cod_conta": "ReceitaPatrimonial",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 489163.12
+      "valor": 625663.26
      },
      {
       "conta": "RECEITA PATRIMONIAL",
       "cod_conta": "ReceitaPatrimonial",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 59.22
+      "valor": 75.75
      },
      {
       "conta": "RECEITA PATRIMONIAL",
       "cod_conta": "ReceitaPatrimonial",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 336836.88
+      "valor": 200336.74
      },
      {
       "conta": "Valores Mobiliários",
@@ -22090,35 +22090,35 @@
       "cod_conta": "ReceitasDeValoresMobiliarios",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 136296.34
+      "valor": 136500.14
      },
      {
       "conta": "Valores Mobiliários",
       "cod_conta": "ReceitasDeValoresMobiliarios",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 16.5
+      "valor": 16.53
      },
      {
       "conta": "Valores Mobiliários",
       "cod_conta": "ReceitasDeValoresMobiliarios",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 489163.12
+      "valor": 625663.26
      },
      {
       "conta": "Valores Mobiliários",
       "cod_conta": "ReceitasDeValoresMobiliarios",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 59.22
+      "valor": 75.75
      },
      {
       "conta": "Valores Mobiliários",
       "cod_conta": "ReceitasDeValoresMobiliarios",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 336836.88
+      "valor": 200336.74
      },
      {
       "conta": "RECEITA DE SERVIÇOS",
@@ -22181,35 +22181,35 @@
       "cod_conta": "TransferenciasCorrentes",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 12597859.75
+      "valor": 10596123.07
      },
      {
       "conta": "TRANSFERÊNCIAS CORRENTES",
       "cod_conta": "TransferenciasCorrentes",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 15.31
+      "valor": 12.88
      },
      {
       "conta": "TRANSFERÊNCIAS CORRENTES",
       "cod_conta": "TransferenciasCorrentes",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 46139202.95
+      "valor": 56735326.02
      },
      {
       "conta": "TRANSFERÊNCIAS CORRENTES",
       "cod_conta": "TransferenciasCorrentes",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 56.09
+      "valor": 68.97
      },
      {
       "conta": "TRANSFERÊNCIAS CORRENTES",
       "cod_conta": "TransferenciasCorrentes",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 36121797.05
+      "valor": 25525673.98
      },
      {
       "conta": "Transferências da União e de suas Entidades",
@@ -22230,35 +22230,35 @@
       "cod_conta": "TransferenciasCorrentesDaUniaoEDeSuasEntidades",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 8378713
+      "valor": 7640132.31
      },
      {
       "conta": "Transferências da União e de suas Entidades",
       "cod_conta": "TransferenciasCorrentesDaUniaoEDeSuasEntidades",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 14.53
+      "valor": 13.25
      },
      {
       "conta": "Transferências da União e de suas Entidades",
       "cod_conta": "TransferenciasCorrentesDaUniaoEDeSuasEntidades",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 31965032.97
+      "valor": 39605165.28
      },
      {
       "conta": "Transferências da União e de suas Entidades",
       "cod_conta": "TransferenciasCorrentesDaUniaoEDeSuasEntidades",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 55.43
+      "valor": 68.67
      },
      {
       "conta": "Transferências da União e de suas Entidades",
       "cod_conta": "TransferenciasCorrentesDaUniaoEDeSuasEntidades",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 25705967.03
+      "valor": 18065834.72
      },
      {
       "conta": "Transferências dos Estados e do Distrito Federal e de suas Entidades",
@@ -22279,35 +22279,35 @@
       "cod_conta": "TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 2548851.02
+      "valor": 1332677.84
      },
      {
       "conta": "Transferências dos Estados e do Distrito Federal e de suas Entidades",
       "cod_conta": "TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 24.07
+      "valor": 12.58
      },
      {
       "conta": "Transferências dos Estados e do Distrito Federal e de suas Entidades",
       "cod_conta": "TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 7258363.91
+      "valor": 8591041.75
      },
      {
       "conta": "Transferências dos Estados e do Distrito Federal e de suas Entidades",
       "cod_conta": "TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 68.54
+      "valor": 81.12
      },
      {
       "conta": "Transferências dos Estados e do Distrito Federal e de suas Entidades",
       "cod_conta": "TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 3331636.09
+      "valor": 1998958.25
      },
      {
       "conta": "Transferências de Outras Instituições Públicas",
@@ -22328,35 +22328,35 @@
       "cod_conta": "TransferenciasCorrentesDeOutrasInstituicoesPublicas",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 1670295.73
+      "valor": 1623312.92
      },
      {
       "conta": "Transferências de Outras Instituições Públicas",
       "cod_conta": "TransferenciasCorrentesDeOutrasInstituicoesPublicas",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 11.93
+      "valor": 11.6
      },
      {
       "conta": "Transferências de Outras Instituições Públicas",
       "cod_conta": "TransferenciasCorrentesDeOutrasInstituicoesPublicas",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 6915806.07
+      "valor": 8539118.99
      },
      {
       "conta": "Transferências de Outras Instituições Públicas",
       "cod_conta": "TransferenciasCorrentesDeOutrasInstituicoesPublicas",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 49.4
+      "valor": 60.99
      },
      {
       "conta": "Transferências de Outras Instituições Públicas",
       "cod_conta": "TransferenciasCorrentesDeOutrasInstituicoesPublicas",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 7084193.93
+      "valor": 5460881.01
      },
      {
       "conta": "OUTRAS RECEITAS CORRENTES",
@@ -22462,20 +22462,6 @@
       "coluna": "PREVISÃO ATUALIZADA (a)",
       "rotulo": "Padrão",
       "valor": 5000000
-     },
-     {
-      "conta": "RECEITAS DE CAPITAL",
-      "cod_conta": "ReceitasDeCapital",
-      "coluna": "No Bimestre (b)",
-      "rotulo": "Padrão",
-      "valor": 2795680.6
-     },
-     {
-      "conta": "RECEITAS DE CAPITAL",
-      "cod_conta": "ReceitasDeCapital",
-      "coluna": "% (b/a)",
-      "rotulo": "Padrão",
-      "valor": 55.91
      },
      {
       "conta": "RECEITAS DE CAPITAL",
@@ -22620,20 +22606,6 @@
      {
       "conta": "TRANSFERÊNCIAS DE CAPITAL",
       "cod_conta": "TransferenciasDeCapital",
-      "coluna": "No Bimestre (b)",
-      "rotulo": "Padrão",
-      "valor": 2795680.6
-     },
-     {
-      "conta": "TRANSFERÊNCIAS DE CAPITAL",
-      "cod_conta": "TransferenciasDeCapital",
-      "coluna": "% (b/a)",
-      "rotulo": "Padrão",
-      "valor": 59.48
-     },
-     {
-      "conta": "TRANSFERÊNCIAS DE CAPITAL",
-      "cod_conta": "TransferenciasDeCapital",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
       "valor": 3651842.95
@@ -22704,20 +22676,6 @@
      {
       "conta": "Transferências dos Estados e do Distrito Federal e de suas Entidades",
       "cod_conta": "TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades",
-      "coluna": "No Bimestre (b)",
-      "rotulo": "Padrão",
-      "valor": 2795680.6
-     },
-     {
-      "conta": "Transferências dos Estados e do Distrito Federal e de suas Entidades",
-      "cod_conta": "TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades",
-      "coluna": "% (b/a)",
-      "rotulo": "Padrão",
-      "valor": 174.73
-     },
-     {
-      "conta": "Transferências dos Estados e do Distrito Federal e de suas Entidades",
-      "cod_conta": "TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
       "valor": 3484414.58
@@ -22755,35 +22713,35 @@
       "cod_conta": "SubtotalDasReceitas",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 15633220.03
+      "valor": 10851085.26
      },
      {
       "conta": "SUBTOTAL DAS RECEITAS (III) = (I + II)",
       "cod_conta": "SubtotalDasReceitas",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 16
+      "valor": 11.11
      },
      {
       "conta": "SUBTOTAL DAS RECEITAS (III) = (I + II)",
       "cod_conta": "SubtotalDasReceitas",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 51039323.14
+      "valor": 61890408.4
      },
      {
       "conta": "SUBTOTAL DAS RECEITAS (III) = (I + II)",
       "cod_conta": "SubtotalDasReceitas",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 52.24
+      "valor": 63.35
      },
      {
       "conta": "SUBTOTAL DAS RECEITAS (III) = (I + II)",
       "cod_conta": "SubtotalDasReceitas",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 46660676.86
+      "valor": 35809591.6
      },
      {
       "conta": "TOTAL DAS RECEITAS (V) = (III + IV)",
@@ -22804,42 +22762,42 @@
       "cod_conta": "TotalReceitas",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 15633220.03
+      "valor": 10851085.26
      },
      {
       "conta": "TOTAL DAS RECEITAS (V) = (III + IV)",
       "cod_conta": "TotalReceitas",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 16
+      "valor": 11.11
      },
      {
       "conta": "TOTAL DAS RECEITAS (V) = (III + IV)",
       "cod_conta": "TotalReceitas",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 51039323.14
+      "valor": 61890408.4
      },
      {
       "conta": "TOTAL DAS RECEITAS (V) = (III + IV)",
       "cod_conta": "TotalReceitas",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 52.24
+      "valor": 63.35
      },
      {
       "conta": "TOTAL DAS RECEITAS (V) = (III + IV)",
       "cod_conta": "TotalReceitas",
       "coluna": "SALDO (a-c)",
       "rotulo": "Padrão",
-      "valor": 46660676.86
+      "valor": 35809591.6
      },
      {
       "conta": "DÉFICIT (VI)",
       "cod_conta": "Deficit",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 462727.89
+      "valor": 1785493.74
      },
      {
       "conta": "TOTAL COM DÉFICIT (VII) = (V + VI)",
@@ -22860,56 +22818,56 @@
       "cod_conta": "TotalReceitasComDeficit",
       "coluna": "No Bimestre (b)",
       "rotulo": "Padrão",
-      "valor": 15633220.03
+      "valor": 10851085.26
      },
      {
       "conta": "TOTAL COM DÉFICIT (VII) = (V + VI)",
       "cod_conta": "TotalReceitasComDeficit",
       "coluna": "% (b/a)",
       "rotulo": "Padrão",
-      "valor": 16
+      "valor": 11.11
      },
      {
       "conta": "TOTAL COM DÉFICIT (VII) = (V + VI)",
       "cod_conta": "TotalReceitasComDeficit",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 51502051.03
+      "valor": 63675902.14
      },
      {
       "conta": "TOTAL COM DÉFICIT (VII) = (V + VI)",
       "cod_conta": "TotalReceitasComDeficit",
       "coluna": "% (c/a)",
       "rotulo": "Padrão",
-      "valor": 52.71
+      "valor": 65.17
      },
      {
       "conta": "SALDOS DE EXERCÍCIOS ANTERIORES",
       "cod_conta": "SaldoDeExerciciosAnterioresUtilizadosParaCreditosAdicionais",
       "coluna": "PREVISÃO ATUALIZADA (a)",
       "rotulo": "Padrão",
-      "valor": 1162458.75
+      "valor": 1568058.75
      },
      {
       "conta": "SALDOS DE EXERCÍCIOS ANTERIORES",
       "cod_conta": "SaldoDeExerciciosAnterioresUtilizadosParaCreditosAdicionais",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 1162458.75
+      "valor": 1568058.75
      },
      {
       "conta": "Superávit Financeiro Utilizado para Créditos Adicionais",
       "cod_conta": "SuperavitFinanceiro",
       "coluna": "PREVISÃO ATUALIZADA (a)",
       "rotulo": "Padrão",
-      "valor": 1162458.75
+      "valor": 1568058.75
      },
      {
       "conta": "Superávit Financeiro Utilizado para Créditos Adicionais",
       "cod_conta": "SuperavitFinanceiro",
       "coluna": "Até o Bimestre (c)",
       "rotulo": "Padrão",
-      "valor": 1162458.75
+      "valor": 1568058.75
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII)",
@@ -22923,56 +22881,56 @@
       "cod_conta": "DespesasExcetoIntraOrcamentarias",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 98995158.75
+      "valor": 99400758.75
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII)",
       "cod_conta": "DespesasExcetoIntraOrcamentarias",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 9931212.04
+      "valor": 10396741.4
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII)",
       "cod_conta": "DespesasExcetoIntraOrcamentarias",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 60522553.73
+      "valor": 70919295.13
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII)",
       "cod_conta": "DespesasExcetoIntraOrcamentarias",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 38472605.02
+      "valor": 28481463.62
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII)",
       "cod_conta": "DespesasExcetoIntraOrcamentarias",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 12987180.93
+      "valor": 12173851.11
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII)",
       "cod_conta": "DespesasExcetoIntraOrcamentarias",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 51502051.03
+      "valor": 63675902.14
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII)",
       "cod_conta": "DespesasExcetoIntraOrcamentarias",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 47493107.72
+      "valor": 35724856.61
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII)",
       "cod_conta": "DespesasExcetoIntraOrcamentarias",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 48222173.96
+      "valor": 60421331.21
      },
      {
       "conta": "DESPESAS CORRENTES",
@@ -22986,56 +22944,56 @@
       "cod_conta": "DespesasCorrentes",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 85499581.71
+      "valor": 86581253.71
      },
      {
       "conta": "DESPESAS CORRENTES",
       "cod_conta": "DespesasCorrentes",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 9307971.31
+      "valor": 9919181.4
      },
      {
       "conta": "DESPESAS CORRENTES",
       "cod_conta": "DespesasCorrentes",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 56126503.39
+      "valor": 66055684.79
      },
      {
       "conta": "DESPESAS CORRENTES",
       "cod_conta": "DespesasCorrentes",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 29373078.32
+      "valor": 20525568.92
      },
      {
       "conta": "DESPESAS CORRENTES",
       "cod_conta": "DespesasCorrentes",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 11927424.91
+      "valor": 11516452.49
      },
      {
       "conta": "DESPESAS CORRENTES",
       "cod_conta": "DespesasCorrentes",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 48502395.99
+      "valor": 60018848.48
      },
      {
       "conta": "DESPESAS CORRENTES",
       "cod_conta": "DespesasCorrentes",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 36997185.72
+      "valor": 26562405.23
      },
      {
       "conta": "DESPESAS CORRENTES",
       "cod_conta": "DespesasCorrentes",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 45222518.92
+      "valor": 56885277.55
      },
      {
       "conta": "PESSOAL E ENCARGOS SOCIAIS",
@@ -23049,56 +23007,56 @@
       "cod_conta": "PessoalEEncargosSociais",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 46544108.17
+      "valor": 46674826.86
      },
      {
       "conta": "PESSOAL E ENCARGOS SOCIAIS",
       "cod_conta": "PessoalEEncargosSociais",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 5008965.81
+      "valor": 5691115.36
      },
      {
       "conta": "PESSOAL E ENCARGOS SOCIAIS",
       "cod_conta": "PessoalEEncargosSociais",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 29883460.08
+      "valor": 35574575.44
      },
      {
       "conta": "PESSOAL E ENCARGOS SOCIAIS",
       "cod_conta": "PessoalEEncargosSociais",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 16660648.09
+      "valor": 11100251.42
      },
      {
       "conta": "PESSOAL E ENCARGOS SOCIAIS",
       "cod_conta": "PessoalEEncargosSociais",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 6934184.05
+      "valor": 6658027.86
      },
      {
       "conta": "PESSOAL E ENCARGOS SOCIAIS",
       "cod_conta": "PessoalEEncargosSociais",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 26005746.67
+      "valor": 32663774.53
      },
      {
       "conta": "PESSOAL E ENCARGOS SOCIAIS",
       "cod_conta": "PessoalEEncargosSociais",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 20538361.5
+      "valor": 14011052.33
      },
      {
       "conta": "PESSOAL E ENCARGOS SOCIAIS",
       "cod_conta": "PessoalEEncargosSociais",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 23062804.18
+      "valor": 29860446.28
      },
      {
       "conta": "JUROS E ENCARGOS DA DÍVIDA",
@@ -23140,56 +23098,56 @@
       "cod_conta": "OutrasDespesasCorrentes",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 38954473.54
+      "valor": 39905426.85
      },
      {
       "conta": "OUTRAS DESPESAS CORRENTES",
       "cod_conta": "OutrasDespesasCorrentes",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 4299005.5
+      "valor": 4228066.04
      },
      {
       "conta": "OUTRAS DESPESAS CORRENTES",
       "cod_conta": "OutrasDespesasCorrentes",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 26243043.31
+      "valor": 30481109.35
      },
      {
       "conta": "OUTRAS DESPESAS CORRENTES",
       "cod_conta": "OutrasDespesasCorrentes",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 12711430.23
+      "valor": 9424317.5
      },
      {
       "conta": "OUTRAS DESPESAS CORRENTES",
       "cod_conta": "OutrasDespesasCorrentes",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 4993240.86
+      "valor": 4858424.63
      },
      {
       "conta": "OUTRAS DESPESAS CORRENTES",
       "cod_conta": "OutrasDespesasCorrentes",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 22496649.32
+      "valor": 27355073.95
      },
      {
       "conta": "OUTRAS DESPESAS CORRENTES",
       "cod_conta": "OutrasDespesasCorrentes",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 16457824.22
+      "valor": 12550352.9
      },
      {
       "conta": "OUTRAS DESPESAS CORRENTES",
       "cod_conta": "OutrasDespesasCorrentes",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 22159714.74
+      "valor": 27024831.27
      },
      {
       "conta": "DESPESAS DE CAPITAL",
@@ -23203,56 +23161,56 @@
       "cod_conta": "DespesasDeCapital",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 12568577.04
+      "valor": 11892505.04
      },
      {
       "conta": "DESPESAS DE CAPITAL",
       "cod_conta": "DespesasDeCapital",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 623240.73
+      "valor": 477560
      },
      {
       "conta": "DESPESAS DE CAPITAL",
       "cod_conta": "DespesasDeCapital",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 4396050.34
+      "valor": 4863610.34
      },
      {
       "conta": "DESPESAS DE CAPITAL",
       "cod_conta": "DespesasDeCapital",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 8172526.7
+      "valor": 7028894.7
      },
      {
       "conta": "DESPESAS DE CAPITAL",
       "cod_conta": "DespesasDeCapital",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 1059756.02
+      "valor": 657398.62
      },
      {
       "conta": "DESPESAS DE CAPITAL",
       "cod_conta": "DespesasDeCapital",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 2999655.04
+      "valor": 3657053.66
      },
      {
       "conta": "DESPESAS DE CAPITAL",
       "cod_conta": "DespesasDeCapital",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 9568922
+      "valor": 8235451.38
      },
      {
       "conta": "DESPESAS DE CAPITAL",
       "cod_conta": "DespesasDeCapital",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 2999655.04
+      "valor": 3536053.66
      },
      {
       "conta": "INVESTIMENTOS",
@@ -23266,56 +23224,56 @@
       "cod_conta": "Investimentos",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 10862577.04
+      "valor": 10301155.04
      },
      {
       "conta": "INVESTIMENTOS",
       "cod_conta": "Investimentos",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 286240.73
+      "valor": 370700
      },
      {
       "conta": "INVESTIMENTOS",
       "cod_conta": "Investimentos",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 3259050.34
+      "valor": 3619750.34
      },
      {
       "conta": "INVESTIMENTOS",
       "cod_conta": "Investimentos",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 7603526.7
+      "valor": 6681404.7
      },
      {
       "conta": "INVESTIMENTOS",
       "cod_conta": "Investimentos",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 803607.05
+      "valor": 549710.08
      },
      {
       "conta": "INVESTIMENTOS",
       "cod_conta": "Investimentos",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 2009661.72
+      "valor": 2559371.8
      },
      {
       "conta": "INVESTIMENTOS",
       "cod_conta": "Investimentos",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 8852915.32
+      "valor": 7741783.24
      },
      {
       "conta": "INVESTIMENTOS",
       "cod_conta": "Investimentos",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 2009661.72
+      "valor": 2438371.8
      },
      {
       "conta": "INVERSÕES FINANCEIRAS",
@@ -23329,21 +23287,21 @@
       "cod_conta": "InversoesFinanceiras",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 151000
+      "valor": 106000
      },
      {
       "conta": "INVERSÕES FINANCEIRAS",
       "cod_conta": "InversoesFinanceiras",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 151000
+      "valor": 106000
      },
      {
       "conta": "INVERSÕES FINANCEIRAS",
       "cod_conta": "InversoesFinanceiras",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 151000
+      "valor": 106000
      },
      {
       "conta": "AMORTIZAÇÃO DA DÍVIDA",
@@ -23357,56 +23315,56 @@
       "cod_conta": "AmortizacaoDaDivida",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 1555000
+      "valor": 1485350
      },
      {
       "conta": "AMORTIZAÇÃO DA DÍVIDA",
       "cod_conta": "AmortizacaoDaDivida",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 337000
+      "valor": 106860
      },
      {
       "conta": "AMORTIZAÇÃO DA DÍVIDA",
       "cod_conta": "AmortizacaoDaDivida",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 1137000
+      "valor": 1243860
      },
      {
       "conta": "AMORTIZAÇÃO DA DÍVIDA",
       "cod_conta": "AmortizacaoDaDivida",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 418000
+      "valor": 241490
      },
      {
       "conta": "AMORTIZAÇÃO DA DÍVIDA",
       "cod_conta": "AmortizacaoDaDivida",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 256148.97
+      "valor": 107688.54
      },
      {
       "conta": "AMORTIZAÇÃO DA DÍVIDA",
       "cod_conta": "AmortizacaoDaDivida",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 989993.32
+      "valor": 1097681.86
      },
      {
       "conta": "AMORTIZAÇÃO DA DÍVIDA",
       "cod_conta": "AmortizacaoDaDivida",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 565006.68
+      "valor": 387668.14
      },
      {
       "conta": "AMORTIZAÇÃO DA DÍVIDA",
       "cod_conta": "AmortizacaoDaDivida",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 989993.32
+      "valor": 1097681.86
      },
      {
       "conta": "RESERVA DE CONTINGÊNCIA",
@@ -23448,56 +23406,56 @@
       "cod_conta": "SubtotalDasDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 98995158.75
+      "valor": 99400758.75
      },
      {
       "conta": "SUBTOTAL DAS DESPESAS (X) = (VIII + IX)",
       "cod_conta": "SubtotalDasDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 9931212.04
+      "valor": 10396741.4
      },
      {
       "conta": "SUBTOTAL DAS DESPESAS (X) = (VIII + IX)",
       "cod_conta": "SubtotalDasDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 60522553.73
+      "valor": 70919295.13
      },
      {
       "conta": "SUBTOTAL DAS DESPESAS (X) = (VIII + IX)",
       "cod_conta": "SubtotalDasDespesas",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 38472605.02
+      "valor": 28481463.62
      },
      {
       "conta": "SUBTOTAL DAS DESPESAS (X) = (VIII + IX)",
       "cod_conta": "SubtotalDasDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 12987180.93
+      "valor": 12173851.11
      },
      {
       "conta": "SUBTOTAL DAS DESPESAS (X) = (VIII + IX)",
       "cod_conta": "SubtotalDasDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 51502051.03
+      "valor": 63675902.14
      },
      {
       "conta": "SUBTOTAL DAS DESPESAS (X) = (VIII + IX)",
       "cod_conta": "SubtotalDasDespesas",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 47493107.72
+      "valor": 35724856.61
      },
      {
       "conta": "SUBTOTAL DAS DESPESAS (X) = (VIII + IX)",
       "cod_conta": "SubtotalDasDespesas",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 48222173.96
+      "valor": 60421331.21
      },
      {
       "conta": "TOTAL DAS DESPESAS (XII) = (X + XI)",
@@ -23511,56 +23469,56 @@
       "cod_conta": "TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 98995158.75
+      "valor": 99400758.75
      },
      {
       "conta": "TOTAL DAS DESPESAS (XII) = (X + XI)",
       "cod_conta": "TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 9931212.04
+      "valor": 10396741.4
      },
      {
       "conta": "TOTAL DAS DESPESAS (XII) = (X + XI)",
       "cod_conta": "TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 60522553.73
+      "valor": 70919295.13
      },
      {
       "conta": "TOTAL DAS DESPESAS (XII) = (X + XI)",
       "cod_conta": "TotalDespesas",
       "coluna": "SALDO (g) = (e-f)",
       "rotulo": "Padrão",
-      "valor": 38472605.02
+      "valor": 28481463.62
      },
      {
       "conta": "TOTAL DAS DESPESAS (XII) = (X + XI)",
       "cod_conta": "TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 12987180.93
+      "valor": 12173851.11
      },
      {
       "conta": "TOTAL DAS DESPESAS (XII) = (X + XI)",
       "cod_conta": "TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 51502051.03
+      "valor": 63675902.14
      },
      {
       "conta": "TOTAL DAS DESPESAS (XII) = (X + XI)",
       "cod_conta": "TotalDespesas",
       "coluna": "SALDO (i) = (e-h)",
       "rotulo": "Padrão",
-      "valor": 47493107.72
+      "valor": 35724856.61
      },
      {
       "conta": "TOTAL DAS DESPESAS (XII) = (X + XI)",
       "cod_conta": "TotalDespesas",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 48222173.96
+      "valor": 60421331.21
      },
      {
       "conta": "TOTAL COM SUPERÁVIT (XIV) = (XII + XIII)",
@@ -23574,47 +23532,47 @@
       "cod_conta": "TotalDespesasComSuperavit",
       "coluna": "DOTAÇÃO ATUALIZADA (e)",
       "rotulo": "Padrão",
-      "valor": 98995158.75
+      "valor": 99400758.75
      },
      {
       "conta": "TOTAL COM SUPERÁVIT (XIV) = (XII + XIII)",
       "cod_conta": "TotalDespesasComSuperavit",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 9931212.04
+      "valor": 10396741.4
      },
      {
       "conta": "TOTAL COM SUPERÁVIT (XIV) = (XII + XIII)",
       "cod_conta": "TotalDespesasComSuperavit",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "rotulo": "Padrão",
-      "valor": 60522553.73
+      "valor": 70919295.13
      },
      {
       "conta": "TOTAL COM SUPERÁVIT (XIV) = (XII + XIII)",
       "cod_conta": "TotalDespesasComSuperavit",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Padrão",
-      "valor": 12987180.93
+      "valor": 12173851.11
      },
      {
       "conta": "TOTAL COM SUPERÁVIT (XIV) = (XII + XIII)",
       "cod_conta": "TotalDespesasComSuperavit",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
       "rotulo": "Padrão",
-      "valor": 51502051.03
+      "valor": 63675902.14
      },
      {
       "conta": "TOTAL COM SUPERÁVIT (XIV) = (XII + XIII)",
       "cod_conta": "TotalDespesasComSuperavit",
       "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
       "rotulo": "Padrão",
-      "valor": 48222173.96
+      "valor": 60421331.21
      }
     ]
    },
    "rreo_02": {
-    "periodo": 4,
+    "periodo": 5,
     "linhas": [
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
@@ -24090,7 +24048,7 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 98995158.75
+      "valor": 99400758.75
      },
      {
       "conta": "Legislativa",
@@ -24111,175 +24069,175 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 269000
+      "valor": 245000
      },
      {
       "conta": "Ação Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 269000
+      "valor": 245000
      },
      {
       "conta": "Administração",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5397008.13
+      "valor": 5399761.13
      },
      {
       "conta": "FU04 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5105008.13
+      "valor": 5130261.13
      },
      {
       "conta": "Controle Interno",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 292000
+      "valor": 269500
      },
      {
       "conta": "Segurança Pública",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 46000
+      "valor": 41000
      },
      {
       "conta": "Policiamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 46000
+      "valor": 41000
      },
      {
       "conta": "Assistência Social",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3093755
+      "valor": 3092519
      },
      {
       "conta": "Assistência à Criança e ao Adolescente",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 128995
+      "valor": 125175
      },
      {
       "conta": "Assistência Comunitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 245369.67
+      "valor": 241369.67
      },
      {
       "conta": "Serviços Socioassistenciais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1127632
+      "valor": 1140132
      },
      {
       "conta": "FU08 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1591758.33
+      "valor": 1585842.33
      },
      {
       "conta": "Saúde",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 25380900
+      "valor": 25447900
      },
      {
       "conta": "Atenção Básica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 13930453.11
+      "valor": 14334858.51
      },
      {
       "conta": "Assistência Hospitalar e Ambulatorial",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6190516.89
+      "valor": 5535202.49
      },
      {
       "conta": "Suporte Profilático e Terapêutico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 305000
+      "valor": 259163
      },
      {
       "conta": "Vigilância Sanitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 696000
+      "valor": 639146
      },
      {
       "conta": "Vigilância Epidemiológica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 837046
+      "valor": 845296
      },
      {
       "conta": "FU10 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3421884
+      "valor": 3834234
      },
      {
       "conta": "Educação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 37188458.75
+      "valor": 37453058.75
      },
      {
       "conta": "Ensino Fundamental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 26927230.75
+      "valor": 27631730.75
      },
      {
       "conta": "Ensino Médio",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 23000
+      "valor": 20000
      },
      {
       "conta": "Ensino Superior",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 56000
+      "valor": 47000
      },
      {
       "conta": "Educação Infantil",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6236228
+      "valor": 6255878
      },
      {
       "conta": "Educação de Jovens e Adultos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 62000
+      "valor": 96000
      },
      {
       "conta": "Educação Especial",
@@ -24293,252 +24251,252 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3524000
+      "valor": 3092450
      },
      {
       "conta": "FU12 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 331000
+      "valor": 281000
      },
      {
       "conta": "Cultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4182013.9
+      "valor": 4015683.9
      },
      {
       "conta": "Patrimônio Histórico Artístico e Arqueológico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 86000
+      "valor": 7670
      },
      {
       "conta": "Difusão Cultural",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4096013.9
+      "valor": 4008013.9
      },
      {
       "conta": "Urbanismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 10804356.1
+      "valor": 11439396.1
      },
      {
       "conta": "Infra-Estrutura Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6177456.1
+      "valor": 6910496.1
      },
      {
       "conta": "Serviços Urbanos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4536900
+      "valor": 4475900
      },
      {
       "conta": "FU15 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 54000
+      "valor": 50000
      },
      {
       "conta": "FU15 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 36000
+      "valor": 3000
      },
      {
       "conta": "Habitação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 156000
+      "valor": 42000
      },
      {
       "conta": "Habitação Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 156000
+      "valor": 42000
      },
      {
       "conta": "Saneamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 347000
+      "valor": 308000
      },
      {
       "conta": "Saneamento Básico Urbano",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 347000
+      "valor": 308000
      },
      {
       "conta": "Gestão Ambiental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 107500
+      "valor": 66250
      },
      {
       "conta": "Preservação e Conservação Ambiental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 32000
+      "valor": 12000
      },
      {
       "conta": "FU18 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 75500
+      "valor": 54250
      },
      {
       "conta": "Agricultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1788740
+      "valor": 1732440
      },
      {
       "conta": "Abastecimento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 40000
+      "valor": 15300
      },
      {
       "conta": "Irrigação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 273000
+      "valor": 261000
      },
      {
       "conta": "Promoção da Produção Agropecuária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 107000
+      "valor": 75900
      },
      {
       "conta": "FU20 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1368740
+      "valor": 1380240
      },
      {
       "conta": "Comércio e Serviços",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 427620
+      "valor": 377620
      },
      {
       "conta": "Turismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 209920
+      "valor": 174920
      },
      {
       "conta": "FU23 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 179700
+      "valor": 173700
      },
      {
       "conta": "FU23 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 38000
+      "valor": 29000
      },
      {
       "conta": "Energia",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1019776.87
+      "valor": 1032276.87
      },
      {
       "conta": "Energia Elétrica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1019776.87
+      "valor": 1032276.87
      },
      {
       "conta": "Transporte",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1499330
+      "valor": 1440349
      },
      {
       "conta": "Transporte Rodoviário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1402830
+      "valor": 1368530
      },
      {
       "conta": "FU26 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 96500
+      "valor": 71819
      },
      {
       "conta": "Desporto e Lazer",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 553700
+      "valor": 502262
      },
      {
       "conta": "Desporto Comunitário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 553700
+      "valor": 502262
      },
      {
       "conta": "Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2496000
+      "valor": 2527242
      },
      {
       "conta": "Serviço da Dívida Interna",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1800000
+      "valor": 1715350
      },
      {
       "conta": "Outros Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 696000
+      "valor": 811892
      },
      {
       "conta": "Reserva de Contingência",
@@ -24552,378 +24510,385 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DOTAÇÃO ATUALIZADA (a)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 98995158.75
+      "valor": 99400758.75
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 9931212.04
+      "valor": 10396741.4
      },
      {
       "conta": "Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 93795.19
+      "valor": 329515.92
      },
      {
       "conta": "Ação Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 93795.19
+      "valor": 329515.92
      },
      {
       "conta": "Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 28800
+      "valor": 40200
      },
      {
       "conta": "Ação Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 28800
+      "valor": 40200
      },
      {
       "conta": "Administração",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 458693.04
+      "valor": 561005
      },
      {
       "conta": "FU04 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 448393.04
+      "valor": 543869
      },
      {
       "conta": "Controle Interno",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 10300
+      "valor": 17136
+     },
+     {
+      "conta": "Segurança Pública",
+      "cod_conta": "RREO2TotalDespesas",
+      "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
+      "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
+      "valor": 1900
+     },
+     {
+      "conta": "Policiamento",
+      "cod_conta": "RREO2TotalDespesas",
+      "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
+      "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
+      "valor": 1900
      },
      {
       "conta": "Assistência Social",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 247548.55
+      "valor": 198504.81
      },
      {
       "conta": "Assistência à Criança e ao Adolescente",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 23900
+      "valor": 7310
      },
      {
       "conta": "Serviços Socioassistenciais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 78378.9
+      "valor": 83789.81
      },
      {
       "conta": "FU08 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 145269.65
+      "valor": 107405
      },
      {
       "conta": "Saúde",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2521105.45
+      "valor": 3169694.8
      },
      {
       "conta": "Atenção Básica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1712186.51
+      "valor": 1969239.71
      },
      {
       "conta": "Assistência Hospitalar e Ambulatorial",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 389174.96
+      "valor": 449150.28
      },
      {
       "conta": "Suporte Profilático e Terapêutico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": -79120
+      "valor": 1050
      },
      {
       "conta": "Vigilância Sanitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 10800
+      "valor": 18300
      },
      {
       "conta": "Vigilância Epidemiológica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 56300
+      "valor": 61800
      },
      {
       "conta": "FU10 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 431763.98
+      "valor": 670154.81
      },
      {
       "conta": "Educação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3655275.22
+      "valor": 3966104.23
      },
      {
       "conta": "Ensino Fundamental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2498801.69
+      "valor": 3025718.84
      },
      {
       "conta": "Educação Infantil",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 751513.32
+      "valor": 646006.39
      },
      {
       "conta": "Educação de Jovens e Adultos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6000
+      "valor": 39000
      },
      {
       "conta": "FU12 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 398360.21
-     },
-     {
-      "conta": "FU12 - Demais Subfunções",
-      "cod_conta": "RREO2TotalDespesas",
-      "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
-      "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 600
+      "valor": 255379
      },
      {
       "conta": "Cultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 700000
+      "valor": 30000
      },
      {
       "conta": "Difusão Cultural",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 700000
+      "valor": 30000
      },
      {
       "conta": "Urbanismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1604973.39
+      "valor": 1666589
      },
      {
       "conta": "Infra-Estrutura Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1283978.39
+      "valor": 1385909
      },
      {
       "conta": "Serviços Urbanos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 320995
+      "valor": 280680
      },
      {
       "conta": "Agricultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 85601.2
+      "valor": 110046.27
      },
      {
       "conta": "Irrigação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 24400
+      "valor": 40000
      },
      {
       "conta": "FU20 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 61201.2
+      "valor": 70046.27
      },
      {
       "conta": "Energia",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 76500
+      "valor": 81500
      },
      {
       "conta": "Energia Elétrica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 76500
+      "valor": 81500
      },
      {
       "conta": "Desporto e Lazer",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 9920
+      "valor": 17900
      },
      {
       "conta": "Desporto Comunitário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 9920
+      "valor": 17900
      },
      {
       "conta": "Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 449000
+      "valor": 223781.37
      },
      {
       "conta": "Serviço da Dívida Interna",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 337000
+      "valor": 106860
      },
      {
       "conta": "Outros Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 112000
+      "valor": 116921.37
      },
      {
       "conta": "TOTAL (III) = (I + II)",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 9931212.04
+      "valor": 10396741.4
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 60522553.73
+      "valor": 70919295.13
      },
      {
       "conta": "Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2457614.02
+      "valor": 2787129.94
      },
      {
       "conta": "Ação Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2457614.02
+      "valor": 2787129.94
      },
      {
       "conta": "Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 183250
+      "valor": 223450
      },
      {
       "conta": "Ação Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 183250
+      "valor": 223450
      },
      {
       "conta": "Administração",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3275970.95
+      "valor": 3836975.95
      },
      {
       "conta": "FU04 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3158570.95
+      "valor": 3702439.95
      },
      {
       "conta": "Controle Interno",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 117400
+      "valor": 134536
      },
      {
       "conta": "Segurança Pública",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 27377.45
+      "valor": 29277.45
      },
      {
       "conta": "Policiamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 27377.45
+      "valor": 29277.45
      },
      {
       "conta": "Assistência Social",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2008291.73
+      "valor": 2206796.54
      },
      {
       "conta": "Assistência à Criança e ao Adolescente",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 75430.54
+      "valor": 82740.54
      },
      {
       "conta": "Assistência Comunitária",
@@ -24937,98 +24902,98 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 699095.59
+      "valor": 782885.4
      },
      {
       "conta": "FU08 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1041185.93
+      "valor": 1148590.93
      },
      {
       "conta": "Saúde",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 16519299.02
+      "valor": 19688993.82
      },
      {
       "conta": "Atenção Básica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 9580704.4
+      "valor": 11549944.11
      },
      {
       "conta": "Assistência Hospitalar e Ambulatorial",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3685694.45
+      "valor": 4134844.73
      },
      {
       "conta": "Suporte Profilático e Terapêutico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 42360.2
+      "valor": 43410.2
      },
      {
       "conta": "Vigilância Sanitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 55000
+      "valor": 73300
      },
      {
       "conta": "Vigilância Epidemiológica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 403798.4
+      "valor": 465598.4
      },
      {
       "conta": "FU10 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2751741.57
+      "valor": 3421896.38
      },
      {
       "conta": "Educação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 22364827.68
+      "valor": 26330931.91
      },
      {
       "conta": "Ensino Fundamental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 17284806.68
+      "valor": 20310525.52
      },
      {
       "conta": "Educação Infantil",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3392094.79
+      "valor": 4038101.18
      },
      {
       "conta": "Educação de Jovens e Adultos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 26368.02
+      "valor": 65368.02
      },
      {
       "conta": "FU12 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1564800.27
+      "valor": 1820179.27
      },
      {
       "conta": "FU12 - Demais Subfunções",
@@ -25042,35 +25007,35 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3719188.62
+      "valor": 3749188.62
      },
      {
       "conta": "Difusão Cultural",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3719188.62
+      "valor": 3749188.62
      },
      {
       "conta": "Urbanismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6709983.2
+      "valor": 8376572.2
      },
      {
       "conta": "Infra-Estrutura Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4640576.98
+      "valor": 6026485.98
      },
      {
       "conta": "Serviços Urbanos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2021406.22
+      "valor": 2302086.22
      },
      {
       "conta": "FU15 - Administração Geral",
@@ -25098,21 +25063,21 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 752071.39
+      "valor": 862117.66
      },
      {
       "conta": "Irrigação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 145041
+      "valor": 185041
      },
      {
       "conta": "FU20 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 607030.39
+      "valor": 677076.66
      },
      {
       "conta": "Comércio e Serviços",
@@ -25133,14 +25098,14 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 412167.92
+      "valor": 493667.92
      },
      {
       "conta": "Energia Elétrica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 412167.92
+      "valor": 493667.92
      },
      {
       "conta": "Transporte",
@@ -25168,42 +25133,42 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 166220
+      "valor": 184120
      },
      {
       "conta": "Desporto Comunitário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 166220
+      "valor": 184120
      },
      {
       "conta": "Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1860568.3
+      "valor": 2084349.67
      },
      {
       "conta": "Serviço da Dívida Interna",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1170368.3
+      "valor": 1277228.3
      },
      {
       "conta": "Outros Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 690200
+      "valor": 807121.37
      },
      {
       "conta": "TOTAL (III) = (I + II)",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 60522553.73
+      "valor": 70919295.13
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
@@ -25217,28 +25182,28 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4.06
+      "valor": 3.93
      },
      {
       "conta": "Ação Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4.06
+      "valor": 3.93
      },
      {
       "conta": "Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.3
+      "valor": 0.32
      },
      {
       "conta": "Ação Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.3
+      "valor": 0.32
      },
      {
       "conta": "Administração",
@@ -25266,21 +25231,21 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.05
+      "valor": 0.04
      },
      {
       "conta": "Policiamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.05
+      "valor": 0.04
      },
      {
       "conta": "Assistência Social",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3.32
+      "valor": 3.11
      },
      {
       "conta": "Assistência à Criança e ao Adolescente",
@@ -25294,203 +25259,203 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.32
+      "valor": 0.27
      },
      {
       "conta": "Serviços Socioassistenciais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1.16
+      "valor": 1.1
      },
      {
       "conta": "FU08 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1.72
+      "valor": 1.62
      },
      {
       "conta": "Saúde",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 27.29
+      "valor": 27.76
      },
      {
       "conta": "Atenção Básica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 15.83
+      "valor": 16.29
      },
      {
       "conta": "Assistência Hospitalar e Ambulatorial",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6.09
+      "valor": 5.83
      },
      {
       "conta": "Suporte Profilático e Terapêutico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.07
+      "valor": 0.06
      },
      {
       "conta": "Vigilância Sanitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.09
+      "valor": 0.1
      },
      {
       "conta": "Vigilância Epidemiológica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.67
+      "valor": 0.66
      },
      {
       "conta": "FU10 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4.55
+      "valor": 4.83
      },
      {
       "conta": "Educação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 36.95
+      "valor": 37.13
      },
      {
       "conta": "Ensino Fundamental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 28.56
+      "valor": 28.64
      },
      {
       "conta": "Educação Infantil",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5.6
+      "valor": 5.69
      },
      {
       "conta": "Educação de Jovens e Adultos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.04
+      "valor": 0.09
      },
      {
       "conta": "FU12 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2.59
+      "valor": 2.57
      },
      {
       "conta": "FU12 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.16
+      "valor": 0.14
      },
      {
       "conta": "Cultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6.15
+      "valor": 5.29
      },
      {
       "conta": "Difusão Cultural",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6.15
+      "valor": 5.29
      },
      {
       "conta": "Urbanismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 11.09
+      "valor": 11.81
      },
      {
       "conta": "Infra-Estrutura Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 7.67
+      "valor": 8.5
      },
      {
       "conta": "Serviços Urbanos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3.34
+      "valor": 3.25
      },
      {
       "conta": "FU15 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.08
+      "valor": 0.07
      },
      {
       "conta": "Agricultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1.24
+      "valor": 1.22
      },
      {
       "conta": "Irrigação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.24
+      "valor": 0.26
      },
      {
       "conta": "FU20 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1
+      "valor": 0.95
      },
      {
       "conta": "Comércio e Serviços",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.09
+      "valor": 0.08
      },
      {
       "conta": "FU23 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.09
+      "valor": 0.08
      },
      {
       "conta": "Energia",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.68
+      "valor": 0.7
      },
      {
       "conta": "Energia Elétrica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.68
+      "valor": 0.7
      },
      {
       "conta": "Transporte",
@@ -25511,28 +25476,28 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.27
+      "valor": 0.26
      },
      {
       "conta": "Desporto Comunitário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.27
+      "valor": 0.26
      },
      {
       "conta": "Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3.07
+      "valor": 2.94
      },
      {
       "conta": "Serviço da Dívida Interna",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (b/total b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1.93
+      "valor": 1.8
      },
      {
       "conta": "Outros Encargos Especiais",
@@ -25553,196 +25518,196 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 38472605.02
+      "valor": 28481463.62
      },
      {
       "conta": "Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 853385.98
+      "valor": 523870.06
      },
      {
       "conta": "Ação Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 853385.98
+      "valor": 523870.06
      },
      {
       "conta": "Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 85750
+      "valor": 21550
      },
      {
       "conta": "Ação Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 85750
+      "valor": 21550
      },
      {
       "conta": "Administração",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2121037.18
+      "valor": 1562785.18
      },
      {
       "conta": "FU04 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1946437.18
+      "valor": 1427821.18
      },
      {
       "conta": "Controle Interno",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 174600
+      "valor": 134964
      },
      {
       "conta": "Segurança Pública",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 18622.55
+      "valor": 11722.55
      },
      {
       "conta": "Policiamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 18622.55
+      "valor": 11722.55
      },
      {
       "conta": "Assistência Social",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1085463.27
+      "valor": 885722.46
      },
      {
       "conta": "Assistência à Criança e ao Adolescente",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 53564.46
+      "valor": 42434.46
      },
      {
       "conta": "Assistência Comunitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 52790
+      "valor": 48790
      },
      {
       "conta": "Serviços Socioassistenciais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 428536.41
+      "valor": 357246.6
      },
      {
       "conta": "FU08 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 550572.4
+      "valor": 437251.4
      },
      {
       "conta": "Saúde",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 8861600.98
+      "valor": 5758906.18
      },
      {
       "conta": "Atenção Básica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4349748.71
+      "valor": 2784914.4
      },
      {
       "conta": "Assistência Hospitalar e Ambulatorial",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2504822.44
+      "valor": 1400357.76
      },
      {
       "conta": "Suporte Profilático e Terapêutico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 262639.8
+      "valor": 215752.8
      },
      {
       "conta": "Vigilância Sanitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 641000
+      "valor": 565846
      },
      {
       "conta": "Vigilância Epidemiológica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 433247.6
+      "valor": 379697.6
      },
      {
       "conta": "FU10 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 670142.43
+      "valor": 412337.62
      },
      {
       "conta": "Educação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 14823631.07
+      "valor": 11122126.84
      },
      {
       "conta": "Ensino Fundamental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 9642424.07
+      "valor": 7321205.23
      },
      {
       "conta": "Ensino Médio",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 23000
+      "valor": 20000
      },
      {
       "conta": "Ensino Superior",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 56000
+      "valor": 47000
      },
      {
       "conta": "Educação Infantil",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2844133.21
+      "valor": 2217776.82
      },
      {
       "conta": "Educação de Jovens e Adultos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 35631.98
+      "valor": 30631.98
      },
      {
       "conta": "Educação Especial",
@@ -25756,252 +25721,252 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1959199.73
+      "valor": 1272270.73
      },
      {
       "conta": "FU12 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 234242.08
+      "valor": 184242.08
      },
      {
       "conta": "Cultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 462825.28
+      "valor": 266495.28
      },
      {
       "conta": "Patrimônio Histórico Artístico e Arqueológico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 86000
+      "valor": 7670
      },
      {
       "conta": "Difusão Cultural",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 376825.28
+      "valor": 258825.28
      },
      {
       "conta": "Urbanismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4094372.9
+      "valor": 3062823.9
      },
      {
       "conta": "Infra-Estrutura Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1536879.12
+      "valor": 884010.12
      },
      {
       "conta": "Serviços Urbanos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2515493.78
+      "valor": 2173813.78
      },
      {
       "conta": "FU15 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6000
+      "valor": 2000
      },
      {
       "conta": "FU15 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 36000
+      "valor": 3000
      },
      {
       "conta": "Habitação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 155691.61
+      "valor": 41691.61
      },
      {
       "conta": "Habitação Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 155691.61
+      "valor": 41691.61
      },
      {
       "conta": "Saneamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 347000
+      "valor": 308000
      },
      {
       "conta": "Saneamento Básico Urbano",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 347000
+      "valor": 308000
      },
      {
       "conta": "Gestão Ambiental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 107500
+      "valor": 66250
      },
      {
       "conta": "Preservação e Conservação Ambiental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 32000
+      "valor": 12000
      },
      {
       "conta": "FU18 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 75500
+      "valor": 54250
      },
      {
       "conta": "Agricultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1036668.61
+      "valor": 870322.34
      },
      {
       "conta": "Abastecimento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 40000
+      "valor": 15300
      },
      {
       "conta": "Irrigação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 127959
+      "valor": 75959
      },
      {
       "conta": "Promoção da Produção Agropecuária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 107000
+      "valor": 75900
      },
      {
       "conta": "FU20 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 761709.61
+      "valor": 703163.34
      },
      {
       "conta": "Comércio e Serviços",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 373783.33
+      "valor": 323783.33
      },
      {
       "conta": "Turismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 209920
+      "valor": 174920
      },
      {
       "conta": "FU23 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 125863.33
+      "valor": 119863.33
      },
      {
       "conta": "FU23 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 38000
+      "valor": 29000
      },
      {
       "conta": "Energia",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 607608.95
+      "valor": 538608.95
      },
      {
       "conta": "Energia Elétrica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 607608.95
+      "valor": 538608.95
      },
      {
       "conta": "Transporte",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1487751.61
+      "valor": 1428770.61
      },
      {
       "conta": "Transporte Rodoviário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1402721.61
+      "valor": 1368421.61
      },
      {
       "conta": "FU26 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 85030
+      "valor": 60349
      },
      {
       "conta": "Desporto e Lazer",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 387480
+      "valor": 318142
      },
      {
       "conta": "Desporto Comunitário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 387480
+      "valor": 318142
      },
      {
       "conta": "Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 635431.7
+      "valor": 442892.33
      },
      {
       "conta": "Serviço da Dívida Interna",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 629631.7
+      "valor": 438121.7
      },
      {
       "conta": "Outros Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5800
+      "valor": 4770.63
      },
      {
       "conta": "Reserva de Contingência",
@@ -26015,28 +25980,28 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (c) = (a-b)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 38472605.02
+      "valor": 28481463.62
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 12987180.93
+      "valor": 12173851.11
      },
      {
       "conta": "Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 457376.26
+      "valor": 441456.2
      },
      {
       "conta": "Ação Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 457376.26
+      "valor": 441456.2
      },
      {
       "conta": "Judiciária",
@@ -26057,189 +26022,189 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 581500.51
+      "valor": 675078.94
      },
      {
       "conta": "FU04 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 564700.51
+      "valor": 659242.94
      },
      {
       "conta": "Controle Interno",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 16800
+      "valor": 15836
      },
      {
       "conta": "Segurança Pública",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3209.26
+      "valor": 3970.54
      },
      {
       "conta": "Policiamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3209.26
+      "valor": 3970.54
      },
      {
       "conta": "Assistência Social",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 401396.18
+      "valor": 350575.15
      },
      {
       "conta": "Assistência à Criança e ao Adolescente",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 16576.23
+      "valor": 16089.62
      },
      {
       "conta": "Assistência Comunitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3200
+      "valor": 9312
      },
      {
       "conta": "Serviços Socioassistenciais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 153220.75
+      "valor": 110651.56
      },
      {
       "conta": "FU08 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 228399.2
+      "valor": 214521.97
      },
      {
       "conta": "Saúde",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3298692.78
+      "valor": 3497920.47
      },
      {
       "conta": "Atenção Básica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2263891.44
+      "valor": 2139133.47
      },
      {
       "conta": "Assistência Hospitalar e Ambulatorial",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 477612.84
+      "valor": 578383.81
      },
      {
       "conta": "Suporte Profilático e Terapêutico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2145.13
+      "valor": 2344.8
      },
      {
       "conta": "Vigilância Sanitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 15017.81
+      "valor": 20226.29
      },
      {
       "conta": "Vigilância Epidemiológica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 65890.2
+      "valor": 66554.2
      },
      {
       "conta": "FU10 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 474135.36
+      "valor": 691277.9
      },
      {
       "conta": "Educação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5216642.41
+      "valor": 4949829.69
      },
      {
       "conta": "Ensino Fundamental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4184682.31
+      "valor": 3884386.53
      },
      {
       "conta": "Educação Infantil",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 697121.19
+      "valor": 672139.78
      },
      {
       "conta": "Educação de Jovens e Adultos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1733.08
+      "valor": 39377.29
      },
      {
       "conta": "FU12 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 333105.83
+      "valor": 353926.09
      },
      {
       "conta": "Cultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 760938.88
+      "valor": 34800
      },
      {
       "conta": "Difusão Cultural",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 760938.88
+      "valor": 34800
      },
      {
       "conta": "Urbanismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1629841.51
+      "valor": 1736410.84
      },
      {
       "conta": "Infra-Estrutura Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1310651.11
+      "valor": 1392914.5
      },
      {
       "conta": "Serviços Urbanos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 311190.4
+      "valor": 335496.34
      },
      {
       "conta": "FU15 - Administração Geral",
@@ -26253,7 +26218,7 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 109791.28
+      "valor": 104004.71
      },
      {
       "conta": "Irrigação",
@@ -26267,266 +26232,266 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 74296.18
+      "valor": 68509.61
      },
      {
       "conta": "Energia",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 99098.77
+      "valor": 83102.35
      },
      {
       "conta": "Energia Elétrica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 99098.77
+      "valor": 83102.35
      },
      {
       "conta": "Transporte",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1872.72
+      "valor": 1871.11
      },
      {
       "conta": "FU26 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1872.72
+      "valor": 1871.11
      },
      {
       "conta": "Desporto e Lazer",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 17100
+      "valor": 16500
      },
      {
       "conta": "Desporto Comunitário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 17100
+      "valor": 16500
      },
      {
       "conta": "Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 378369.37
+      "valor": 246980.11
      },
      {
       "conta": "Serviço da Dívida Interna",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 256148.97
+      "valor": 107688.54
      },
      {
       "conta": "Outros Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 122220.4
+      "valor": 139291.57
      },
      {
       "conta": "TOTAL (III) = (I + II)",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS NO BIMESTRE",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 12987180.93
+      "valor": 12173851.11
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 51502051.03
+      "valor": 63675902.14
      },
      {
       "conta": "Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1778508.59
+      "valor": 2219964.79
      },
      {
       "conta": "Ação Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1778508.59
+      "valor": 2219964.79
      },
      {
       "conta": "Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 141457.33
+      "valor": 172808.33
      },
      {
       "conta": "Ação Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 141457.33
+      "valor": 172808.33
      },
      {
       "conta": "Administração",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2669444.21
+      "valor": 3344523.15
      },
      {
       "conta": "FU04 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2560644.21
+      "valor": 3219887.15
      },
      {
       "conta": "Controle Interno",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 108800
+      "valor": 124636
      },
      {
       "conta": "Segurança Pública",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 17116.94
+      "valor": 21087.48
      },
      {
       "conta": "Policiamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 17116.94
+      "valor": 21087.48
      },
      {
       "conta": "Assistência Social",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1493231.4
+      "valor": 1843806.55
      },
      {
       "conta": "Assistência à Criança e ao Adolescente",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 58123.45
+      "valor": 74213.07
      },
      {
       "conta": "Assistência Comunitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 86521.81
+      "valor": 95833.81
      },
      {
       "conta": "Serviços Socioassistenciais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 548364.37
+      "valor": 659015.93
      },
      {
       "conta": "FU08 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 800221.77
+      "valor": 1014743.74
      },
      {
       "conta": "Saúde",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 14052893.05
+      "valor": 17550813.52
      },
      {
       "conta": "Atenção Básica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 8060768.99
+      "valor": 10199902.46
      },
      {
       "conta": "Assistência Hospitalar e Ambulatorial",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3145324.26
+      "valor": 3723708.07
      },
      {
       "conta": "Suporte Profilático e Terapêutico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 9059.21
+      "valor": 11404.01
      },
      {
       "conta": "Vigilância Sanitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 42246.44
+      "valor": 62472.73
      },
      {
       "conta": "Vigilância Epidemiológica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 266670.76
+      "valor": 333224.96
      },
      {
       "conta": "FU10 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2528823.39
+      "valor": 3220101.29
      },
      {
       "conta": "Educação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 19189095.51
+      "valor": 24138925.2
      },
      {
       "conta": "Ensino Fundamental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 14831307.14
+      "valor": 18715693.67
      },
      {
       "conta": "Educação Infantil",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2861309.77
+      "valor": 3533449.55
      },
      {
       "conta": "Educação de Jovens e Adultos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 16397.9
+      "valor": 55775.19
      },
      {
       "conta": "FU12 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1391022.78
+      "valor": 1744948.87
      },
      {
       "conta": "FU12 - Demais Subfunções",
@@ -26540,42 +26505,42 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3083827.5
+      "valor": 3118627.5
      },
      {
       "conta": "Difusão Cultural",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3083827.5
+      "valor": 3118627.5
      },
      {
       "conta": "Urbanismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6297712.92
+      "valor": 8034123.76
      },
      {
       "conta": "Infra-Estrutura Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4502055.52
+      "valor": 5894970.02
      },
      {
       "conta": "Serviços Urbanos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1763657.4
+      "valor": 2099153.74
      },
      {
       "conta": "FU15 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 32000
+      "valor": 40000
      },
      {
       "conta": "Habitação",
@@ -26596,21 +26561,21 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 648693.58
+      "valor": 752698.29
      },
      {
       "conta": "Irrigação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 142459.5
+      "valor": 177954.6
      },
      {
       "conta": "FU20 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 506234.08
+      "valor": 574743.69
      },
      {
       "conta": "Comércio e Serviços",
@@ -26631,21 +26596,21 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 410054.24
+      "valor": 493156.59
      },
      {
       "conta": "Energia Elétrica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 410054.24
+      "valor": 493156.59
      },
      {
       "conta": "Transporte",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6659.56
+      "valor": 8530.67
      },
      {
       "conta": "Transporte Rodoviário",
@@ -26659,49 +26624,49 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6551.17
+      "valor": 8422.28
      },
      {
       "conta": "Desporto e Lazer",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 65749
+      "valor": 82249
      },
      {
       "conta": "Desporto Comunitário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 65749
+      "valor": 82249
      },
      {
       "conta": "Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1646853.75
+      "valor": 1893833.86
      },
      {
       "conta": "Serviço da Dívida Interna",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1023361.62
+      "valor": 1131050.16
      },
      {
       "conta": "Outros Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 623492.13
+      "valor": 762783.7
      },
      {
       "conta": "TOTAL (III) = (I + II)",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 51502051.03
+      "valor": 63675902.14
      },
      {
       "conta": "DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I)",
@@ -26715,14 +26680,14 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3.45
+      "valor": 3.49
      },
      {
       "conta": "Ação Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3.45
+      "valor": 3.49
      },
      {
       "conta": "Judiciária",
@@ -26743,21 +26708,21 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5.18
+      "valor": 5.25
      },
      {
       "conta": "FU04 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4.97
+      "valor": 5.06
      },
      {
       "conta": "Controle Interno",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.21
+      "valor": 0.2
      },
      {
       "conta": "Segurança Pública",
@@ -26785,49 +26750,49 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.11
+      "valor": 0.12
      },
      {
       "conta": "Assistência Comunitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.17
+      "valor": 0.15
      },
      {
       "conta": "Serviços Socioassistenciais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1.06
+      "valor": 1.03
      },
      {
       "conta": "FU08 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1.55
+      "valor": 1.59
      },
      {
       "conta": "Saúde",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 27.29
+      "valor": 27.56
      },
      {
       "conta": "Atenção Básica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 15.65
+      "valor": 16.02
      },
      {
       "conta": "Assistência Hospitalar e Ambulatorial",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 6.11
+      "valor": 5.85
      },
      {
       "conta": "Suporte Profilático e Terapêutico",
@@ -26841,7 +26806,7 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.08
+      "valor": 0.1
      },
      {
       "conta": "Vigilância Epidemiológica",
@@ -26855,84 +26820,84 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4.91
+      "valor": 5.06
      },
      {
       "conta": "Educação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 37.26
+      "valor": 37.91
      },
      {
       "conta": "Ensino Fundamental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 28.8
+      "valor": 29.39
      },
      {
       "conta": "Educação Infantil",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5.56
+      "valor": 5.55
      },
      {
       "conta": "Educação de Jovens e Adultos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.03
+      "valor": 0.09
      },
      {
       "conta": "FU12 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2.7
+      "valor": 2.74
      },
      {
       "conta": "FU12 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.17
+      "valor": 0.14
      },
      {
       "conta": "Cultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5.99
+      "valor": 4.9
      },
      {
       "conta": "Difusão Cultural",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5.99
+      "valor": 4.9
      },
      {
       "conta": "Urbanismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 12.23
+      "valor": 12.62
      },
      {
       "conta": "Infra-Estrutura Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 8.74
+      "valor": 9.26
      },
      {
       "conta": "Serviços Urbanos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3.42
+      "valor": 3.3
      },
      {
       "conta": "FU15 - Administração Geral",
@@ -26946,7 +26911,7 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1.26
+      "valor": 1.18
      },
      {
       "conta": "Irrigação",
@@ -26960,21 +26925,21 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.98
+      "valor": 0.9
      },
      {
       "conta": "Energia",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.8
+      "valor": 0.77
      },
      {
       "conta": "Energia Elétrica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 0.8
+      "valor": 0.77
      },
      {
       "conta": "Transporte",
@@ -27009,21 +26974,21 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3.2
+      "valor": 2.97
      },
      {
       "conta": "Serviço da Dívida Interna",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1.99
+      "valor": 1.78
      },
      {
       "conta": "Outros Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "% (d/total d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1.21
+      "valor": 1.2
      },
      {
       "conta": "TOTAL (III) = (I + II)",
@@ -27037,196 +27002,196 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 47493107.72
+      "valor": 35724856.61
      },
      {
       "conta": "Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1532491.41
+      "valor": 1091035.21
      },
      {
       "conta": "Ação Legislativa",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1532491.41
+      "valor": 1091035.21
      },
      {
       "conta": "Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 127542.67
+      "valor": 72191.67
      },
      {
       "conta": "Ação Judiciária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 127542.67
+      "valor": 72191.67
      },
      {
       "conta": "Administração",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2727563.92
+      "valor": 2055237.98
      },
      {
       "conta": "FU04 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2544363.92
+      "valor": 1910373.98
      },
      {
       "conta": "Controle Interno",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 183200
+      "valor": 144864
      },
      {
       "conta": "Segurança Pública",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 28883.06
+      "valor": 19912.52
      },
      {
       "conta": "Policiamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 28883.06
+      "valor": 19912.52
      },
      {
       "conta": "Assistência Social",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1600523.6
+      "valor": 1248712.45
      },
      {
       "conta": "Assistência à Criança e ao Adolescente",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 70871.55
+      "valor": 50961.93
      },
      {
       "conta": "Assistência Comunitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 158847.86
+      "valor": 145535.86
      },
      {
       "conta": "Serviços Socioassistenciais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 579267.63
+      "valor": 481116.07
      },
      {
       "conta": "FU08 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 791536.56
+      "valor": 571098.59
      },
      {
       "conta": "Saúde",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 11328006.95
+      "valor": 7897086.48
      },
      {
       "conta": "Atenção Básica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 5869684.12
+      "valor": 4134956.05
      },
      {
       "conta": "Assistência Hospitalar e Ambulatorial",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3045192.63
+      "valor": 1811494.42
      },
      {
       "conta": "Suporte Profilático e Terapêutico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 295940.79
+      "valor": 247758.99
      },
      {
       "conta": "Vigilância Sanitária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 653753.56
+      "valor": 576673.27
      },
      {
       "conta": "Vigilância Epidemiológica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 570375.24
+      "valor": 512071.04
      },
      {
       "conta": "FU10 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 893060.61
+      "valor": 614132.71
      },
      {
       "conta": "Educação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 17999363.24
+      "valor": 13314133.55
      },
      {
       "conta": "Ensino Fundamental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 12095923.61
+      "valor": 8916037.08
      },
      {
       "conta": "Ensino Médio",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 23000
+      "valor": 20000
      },
      {
       "conta": "Ensino Superior",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 56000
+      "valor": 47000
      },
      {
       "conta": "Educação Infantil",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 3374918.23
+      "valor": 2722428.45
      },
      {
       "conta": "Educação de Jovens e Adultos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 45602.1
+      "valor": 40224.81
      },
      {
       "conta": "Educação Especial",
@@ -27240,252 +27205,252 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2132977.22
+      "valor": 1347501.13
      },
      {
       "conta": "FU12 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 241942.08
+      "valor": 191942.08
      },
      {
       "conta": "Cultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1098186.4
+      "valor": 897056.4
      },
      {
       "conta": "Patrimônio Histórico Artístico e Arqueológico",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 86000
+      "valor": 7670
      },
      {
       "conta": "Difusão Cultural",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1012186.4
+      "valor": 889386.4
      },
      {
       "conta": "Urbanismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 4506643.18
+      "valor": 3405272.34
      },
      {
       "conta": "Infra-Estrutura Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1675400.58
+      "valor": 1015526.08
      },
      {
       "conta": "Serviços Urbanos",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 2773242.6
+      "valor": 2376746.26
      },
      {
       "conta": "FU15 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 22000
+      "valor": 10000
      },
      {
       "conta": "FU15 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 36000
+      "valor": 3000
      },
      {
       "conta": "Habitação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 155783.22
+      "valor": 41783.22
      },
      {
       "conta": "Habitação Urbana",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 155783.22
+      "valor": 41783.22
      },
      {
       "conta": "Saneamento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 347000
+      "valor": 308000
      },
      {
       "conta": "Saneamento Básico Urbano",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 347000
+      "valor": 308000
      },
      {
       "conta": "Gestão Ambiental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 107500
+      "valor": 66250
      },
      {
       "conta": "Preservação e Conservação Ambiental",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 32000
+      "valor": 12000
      },
      {
       "conta": "FU18 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 75500
+      "valor": 54250
      },
      {
       "conta": "Agricultura",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1140046.42
+      "valor": 979741.71
      },
      {
       "conta": "Abastecimento",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 40000
+      "valor": 15300
      },
      {
       "conta": "Irrigação",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 130540.5
+      "valor": 83045.4
      },
      {
       "conta": "Promoção da Produção Agropecuária",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 107000
+      "valor": 75900
      },
      {
       "conta": "FU20 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 862505.92
+      "valor": 805496.31
      },
      {
       "conta": "Comércio e Serviços",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 427083.33
+      "valor": 377083.33
      },
      {
       "conta": "Turismo",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 209920
+      "valor": 174920
      },
      {
       "conta": "FU23 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 179163.33
+      "valor": 173163.33
      },
      {
       "conta": "FU23 - Demais Subfunções",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 38000
+      "valor": 29000
      },
      {
       "conta": "Energia",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 609722.63
+      "valor": 539120.28
      },
      {
       "conta": "Energia Elétrica",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 609722.63
+      "valor": 539120.28
      },
      {
       "conta": "Transporte",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1492670.44
+      "valor": 1431818.33
      },
      {
       "conta": "Transporte Rodoviário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 1402721.61
+      "valor": 1368421.61
      },
      {
       "conta": "FU26 - Administração Geral",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 89948.83
+      "valor": 63396.72
      },
      {
       "conta": "Desporto e Lazer",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 487951
+      "valor": 420013
      },
      {
       "conta": "Desporto Comunitário",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 487951
+      "valor": 420013
      },
      {
       "conta": "Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 849146.25
+      "valor": 633408.14
      },
      {
       "conta": "Serviço da Dívida Interna",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 776638.38
+      "valor": 584299.84
      },
      {
       "conta": "Outros Encargos Especiais",
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 72507.87
+      "valor": 49108.3
      },
      {
       "conta": "Reserva de Contingência",
@@ -27499,7 +27464,7 @@
       "cod_conta": "RREO2TotalDespesas",
       "coluna": "SALDO (e) = (a-d)",
       "rotulo": "Total das Despesas Exceto Intra-Orçamentárias",
-      "valor": 47493107.72
+      "valor": 35724856.61
      }
     ]
    },
