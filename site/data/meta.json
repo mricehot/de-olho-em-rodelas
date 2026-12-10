@@ -1,33 +1,33 @@
 {
  "fontes": {
   "siconfi": {
-   "tentativa": "2026-12-08T21:32:29+00:00",
+   "tentativa": "2026-12-10T00:20:21+00:00",
    "ok": true,
-   "sucesso": "2026-12-08T21:32:29+00:00",
+   "sucesso": "2026-12-10T00:20:21+00:00",
    "erro": null
   },
   "transferencias": {
-   "tentativa": "2026-12-08T21:32:51+00:00",
+   "tentativa": "2026-12-10T00:20:42+00:00",
    "ok": false,
    "sucesso": "2026-11-04T17:29:26+00:00",
    "erro": "https://apiapex.tesouro.gov.br/aria/v1/transferencias_constitucionais/custom/estados"
   },
   "despesas": {
-   "tentativa": "2026-12-08T21:32:52+00:00",
+   "tentativa": "2026-12-10T00:20:43+00:00",
    "ok": true,
-   "sucesso": "2026-12-08T21:32:52+00:00",
+   "sucesso": "2026-12-10T00:20:43+00:00",
    "erro": null
   },
   "pncp": {
-   "tentativa": "2026-12-08T21:34:03+00:00",
+   "tentativa": "2026-12-10T00:21:57+00:00",
    "ok": true,
-   "sucesso": "2026-12-08T21:34:03+00:00",
+   "sucesso": "2026-12-10T00:21:57+00:00",
    "erro": null
   },
   "cgu": {
-   "tentativa": "2026-12-08T21:53:59+00:00",
+   "tentativa": "2026-12-10T00:44:31+00:00",
    "ok": true,
-   "sucesso": "2026-12-08T21:53:59+00:00",
+   "sucesso": "2026-12-10T00:44:31+00:00",
    "erro": null
   }
  },
