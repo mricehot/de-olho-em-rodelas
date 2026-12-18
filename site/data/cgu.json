@@ -1,6 +1,6 @@
 {
  "fonte": "Portal da Transparência - CGU",
- "atualizado_em": "2026-12-17T16:09:26+00:00",
+ "atualizado_em": "2026-12-18T16:04:23+00:00",
  "convenios": [
   {
    "numero": "024019/2026",
@@ -403,13 +403,18 @@
   },
   {
    "mes": "2026-09",
-   "valor": 2649808.0,
-   "beneficiados": 3907
+   "valor": 2656008.0,
+   "beneficiados": 3917
   },
   {
    "mes": "2026-10",
-   "valor": 3057991.0,
-   "beneficiados": 3901
+   "valor": 3082482.0,
+   "beneficiados": 3935
+  },
+  {
+   "mes": "2026-11",
+   "valor": 3085467.0,
+   "beneficiados": 3950
   }
  ],
  "bpc": [

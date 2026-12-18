@@ -1,7 +1,20 @@
 {
  "fonte": "PNCP - Portal Nacional de Contratações Públicas",
- "atualizado_em": "2026-12-17T16:09:26+00:00",
+ "atualizado_em": "2026-12-18T16:04:23+00:00",
  "contratacoes": [
+  {
+   "id": "14217350000119-1-000050/2026",
+   "numero": "033",
+   "processo": "295/2026",
+   "objeto": "[LICITANET] - CONTRATAÇÃO EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE VEÍCULOS PESADOS DESTINADOS A EXECUÇÃO DOS SERVIÇOS CONTINUADOS DE COLETA DE RESÍDUOS SÓLIDOS DOMICILIARES E COMERCIAIS (LIXO), TRANSPORTE DE ENTULHOS E TRANSPORTE DE MATERIAIS DIVERSOS NA ÁREA URBANA E RURAL, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA DE OBRAS E INFRAESTRUTURA DO MUNICÍPIO DE RODELAS/BA, conforme especificações e condições constantes no termo de referência, parte integrante e indissociável do edital",
+   "modalidade": "Pregão - Eletrônico",
+   "situacao": "Divulgada no PNCP",
+   "valor_estimado": 1017939.84,
+   "valor_homologado": null,
+   "data": "2026-12-17",
+   "abertura": "2026-12-17",
+   "link": "https://pncp.gov.br/app/editais/14217350000119/2026/50"
+  },
   {
    "id": "14217350000119-1-000047/2026",
    "numero": "030",
