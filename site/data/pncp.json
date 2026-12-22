@@ -1,6 +1,6 @@
 {
  "fonte": "PNCP - Portal Nacional de Contratações Públicas",
- "atualizado_em": "2026-12-20T15:33:14+00:00",
+ "atualizado_em": "2026-12-22T17:20:31+00:00",
  "contratacoes": [
   {
    "id": "14217350000119-1-000050/2026",
@@ -49,7 +49,7 @@
    "modalidade": "Pregão - Eletrônico",
    "situacao": "Divulgada no PNCP",
    "valor_estimado": 767304.14,
-   "valor_homologado": null,
+   "valor_homologado": 761752.0,
    "data": "2026-12-07",
    "abertura": "2026-12-07",
    "link": "https://pncp.gov.br/app/editais/14217350000119/2026/49"
@@ -75,7 +75,7 @@
    "modalidade": "Pregão - Eletrônico",
    "situacao": "Divulgada no PNCP",
    "valor_estimado": 158783.27,
-   "valor_homologado": null,
+   "valor_homologado": 118000.0,
    "data": "2026-11-09",
    "abertura": "2026-11-09",
    "link": "https://pncp.gov.br/app/editais/14217350000119/2026/45"
@@ -88,7 +88,7 @@
    "modalidade": "Pregão - Eletrônico",
    "situacao": "Divulgada no PNCP",
    "valor_estimado": 2177598.14,
-   "valor_homologado": null,
+   "valor_homologado": 14650.0,
    "data": "2026-11-09",
    "abertura": "2026-11-09",
    "link": "https://pncp.gov.br/app/editais/14217350000119/2026/46"
