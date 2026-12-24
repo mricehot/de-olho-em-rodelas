@@ -1,33 +1,33 @@
 {
  "fontes": {
   "siconfi": {
-   "tentativa": "2026-12-23T16:50:29+00:00",
+   "tentativa": "2026-12-24T16:49:08+00:00",
    "ok": true,
-   "sucesso": "2026-12-23T16:50:29+00:00",
+   "sucesso": "2026-12-24T16:49:08+00:00",
    "erro": null
   },
   "transferencias": {
-   "tentativa": "2026-12-23T16:50:50+00:00",
+   "tentativa": "2026-12-24T16:49:20+00:00",
    "ok": false,
    "sucesso": "2026-11-04T17:29:26+00:00",
-   "erro": "https://apiapex.tesouro.gov.br/aria/v1/transferencias_constitucionais/custom/estados"
+   "erro": "403 Client Error: Forbidden for url: https://apiapex.tesouro.gov.br/aria/v1/transferencias_constitucionais/custom/estados"
   },
   "despesas": {
-   "tentativa": "2026-12-23T16:50:51+00:00",
+   "tentativa": "2026-12-24T16:49:21+00:00",
    "ok": true,
-   "sucesso": "2026-12-23T16:50:51+00:00",
+   "sucesso": "2026-12-24T16:49:21+00:00",
    "erro": null
   },
   "pncp": {
-   "tentativa": "2026-12-23T16:52:00+00:00",
+   "tentativa": "2026-12-24T16:50:29+00:00",
    "ok": true,
-   "sucesso": "2026-12-23T16:52:00+00:00",
+   "sucesso": "2026-12-24T16:50:29+00:00",
    "erro": null
   },
   "cgu": {
-   "tentativa": "2026-12-23T17:08:57+00:00",
+   "tentativa": "2026-12-24T17:01:50+00:00",
    "ok": true,
-   "sucesso": "2026-12-23T17:08:57+00:00",
+   "sucesso": "2026-12-24T17:01:50+00:00",
    "erro": null
   }
  },
